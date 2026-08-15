@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Personal Portfolio Website Design</title>
+    <link href='https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css' rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <a href="#" class="logo">Portfolio</a>
+         <i class="fa-solid fa-bars" id="menu-icon"></i>
+         <nav class="navbar">
+           <a href="#home" class="active">Home</a>
+           <a href="#about">About</a>
+           <a href="#skills">Skills</a>
+           <a href="#project">Projects</a>
+           <a href="#contact">Contact</a>
+         </nav>
+    </header>
+
+    <section class="home" id="home">
+       <div class="home-content">
+        <h3>Hello, It's Me</h3>
+        <h1>Komal Godbole</h1>
+        <h3>And I'm a 
+                <span style="--i:4;" data-text="Web Developer">Web Developer</span>
+                <span style="--i:3;" data-text="Full Stack Developer">Full Stack Developer</span>
+                <span style="--i:2;" data-text="MERN Stack Developer">MERN Stack Developer</span>
+                <span style="--i:1;" data-text="Tech Enthusiast">Tech Enthusiast</span>
+        </h3>
+        <P>I'm a Full Stack web Developer, passionate about building responsive, user-friendlyed web applications using the MERN stack. I love turning ideas into real, working products -- from restaurant table booking platforms to AI-powered tools.</P>
+        <div class="social-media">
+            <a href="https://www.instagram.com/thekomlllll_?igsh=aTU4ZmQ2MjlnZ3Jz&igsi=aTU4ZmQ2MjlnZ3Jz"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://www.linkedin.com/in/komal-godbole"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="https://github.com/komalgodbole16-lab"><i class="fa-brands fa-github"></i></a>
+            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+        </div>
+         <a href="#" class="btn">Download CV</a>
+       </div>
+
+       <div class="home-img">
+            <div class="img-box">
+                <div class="img-item">
+                    <img src="images/komal photo.png">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- about -->
+     <section class="about" id="about">
+        <div class="about-img">
+           <img src="images/komal photo.png" alt="">
+        </div>
+
+        <div class="about-content">
+            <h2 class="heading"> About <span>Me</span></h2>
+            <h3>FullStack web Developer</h3>
+            <p>I'm Komal Godbole, a final-year Computer Science Engineering student and Full Stack Web Developer skilled in the MERN stack (MongoDB, Express, React, Node.js). I enjoy building complete web applications — from designing responsive UIs to developing secure backend APIs and integrating databases. Some of my recent work includes a restaurant booking platform with admin and owner panels, and an AI-powered resume builder using the Gemini API. I'm currently looking for a web development internship where I can apply my skills and keep learning.</p>
+            <a href="#" id="readMoreBtn" class="btn">Read More</a>
+        </div>
+     </section>
+
+     <section id="education" class="education-section">
+  <h2 class="heading">Education <span>Journey</span></h2>
+
+  <div class="timeline">
+
+    <div class="edu-card">
+      <div class="edu-icon">🎓</div>
+      <div class="edu-content">
+        <h3>B.Tech in Computer Science Engineering</h3>
+        <p class="edu-institute">G.H. Raisoni University</p>
+        <p class="edu-year">2023 – 2027</p>
+        <p class="edu-score">CGPA: 9.02</p>
+      </div>
+    </div>
+
+    <div class="edu-card">
+      <div class="edu-icon">📘</div>
+      <div class="edu-content">
+        <h3>12th Grade (Science - PCMB)</h3>
+        <p class="edu-institute">[Bhalerao High School], [Maharashtra Board]</p>
+        <p class="edu-year">[2023]</p>
+      </div>
+    </div>
+
+    <div class="edu-card">
+      <div class="edu-icon">📗</div>
+      <div class="edu-content">
+        <h3>10th Grade</h3>
+        <p class="edu-institute">[Education Point Public School], [Maharashtra Board]</p>
+        <p class="edu-year">[2021]</p>
+        <p class="edu-score">[94.80]%</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+     <!--skills -->
+      <section class="skills" id="skills">
+        <h2 class="heading">My <span>Skills</span></h2>
+
+        <div class="skills-container">
+            <div class="skills-box">
+                <i class="	fa-brands fa-react"></i>
+                <h3>Frontend Development</h3>
+                <p>Building responsive, interactive user interfaces using HTML, CSS, JavaScript, and React.js with modern UI libraries like Tailwind CSS.</p>
+            </div>
+
+            <div class="skills-box">
+                <i class="	fa-brands fa-node-js"></i>
+                <h3>Backend Development</h3>
+                <p>Developing secure REST APIs and server-side logic using Node.js and Express.js, with authentication and middleware handling.</p>
+            </div>
+
+            <div class="skills-box">
+                <i class="	fa-solid fa-database"></i>
+                <h3>Database Management</h3>
+                <p>Designing and managing databases using MongoDB and Mongoose, including schema design and data relationships.</p>
+            </div>
+
+            <div class="skills-box">
+                <i class="fa-solid fa-layer-group"></i>
+                <h3>Full Stack Integration</h3>
+                <p>Connecting frontend and backend seamlessly to build complete, production-ready web applications end-to-end.</p>
+            </div>
+
+            <div class="skills-box">
+                <i class="fa-brands fa-git-alt"></i>
+                <h3>Version Control & Deployment</h3>
+                <p>Using Git and GitHub for version control, deploying frontend on Vercel and backend on Render.</p>
+            </div>
+
+            <div class="skills-box">
+                <i class="	fa-solid fa-plug"></i>
+                <h3>API Integration</h3>
+                <p>Integrating third-party APIs (like Gemini AI, ImageKit) to add smart, AI-powered features to applications.</p>
+            </div>
+        </div>
+        <a href="#" id="readMoreBtnskills" class="btn">Read More</a>
+      </section>
+
+      <!-- soft skills -->
+
+      <section class="soft-skills" id="soft-skills">
+        <h2 class="heading">My <span>Soft Skills</span></h2>
+
+        <div class="skills-container">
+            <div class="skills-box">
+                <i class="fa-solid fa-puzzle-piece"></i>
+                <h3>Problem Solving</h3>
+                <p>Breaking down complex challenges into manageable steps, debugging efficiently and finding practical solutions under pressure.</p>
+            </div>
+
+            <div class="skills-box">
+                <i class="fa-solid fa-clock"></i>
+                <h3>Time Management</h3>
+                <p>Balancing academics, projects, and self-learning by prioritizing tasks and meeting deadlines consistently.</p>
+            </div>
+
+            <div class="skills-box">
+                <i class="fa-solid fa-book-open"></i>
+                <h3>Self-Learning</h3>
+                <p>Continuously exploring new technologies and tools independently through documentation, tutorials, and hands-on practice.</p>
+            </div>
+
+            <div class="skills-box">
+                <i class="	fa-solid fa-comments"></i>
+                <h3>Communication</h3>
+                <p>Clearly explaining technical concepts and project decisions, whether writing documentation or discussing ideas with others.</p>
+            </div>
+
+            <div class="skills-box">
+                <i class="fa-solid fa-arrows-rotate"></i>
+                <h3>Adaptability</h3>
+                <p>Quickly adjusting to new tech stacks, tools, and requirements while working independently on diverse projects.</p>
+            </div>
+
+            <div class="skills-box">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <h3>Attention to Detail</h3>
+                <p>Focusing on clean code, consistent UI, and thorough testing to catch bugs and edge cases before they become issues.</p>
+            </div>
+        </div>
+      </section>
+
+      <!-- project -->
+       <section class="project" id="project">
+          <h2 class="heading">Latest <span>Projects</span></h2>
+
+          <div class="project-container">
+            <div class="project-box">
+             <img src="images/project1.png" alt="">
+             <div class="project-layer">
+                <h4>AI Resume Builder</h4>
+                <p>An AI-powered resume builder that helps users create professional resumes in minutes using Google Gemini AI. Built with the MERN stack, featuring real-time content enhancement and secure authentication.<br>Tech: React, Node.js, MongoDB, Express, Gemini API
+                </p>
+                <a href="https://ai-resume-builder-six-inky.vercel.app/"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+             </div>
+            </div>
+
+            <div class="project-box">
+             <img src="images/project2.png" alt="">
+             <div class="project-layer">
+                <h4>DashDine </h4>
+                <p>A full-featured restaurant booking platform with separate user, owner, and admin panels. Built using TypeScript and Node.js with MongoDB for seamless table reservations and restaurant management.<br>Tech: TypeScript, Node.js, Express, MongoDB.</p>
+                <a href="https://dash-dine.vercel.app/"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+             </div>
+            </div>
+
+            <div class="project-box">
+             <img src="images/project3.png" alt="">
+             <div class="project-layer">
+                <h4>Rock Paper Scissors Game</h4>
+                <p>An interactive browser-based Rock Paper Scissors game with real-time score tracking and smooth animations, built using vanilla JavaScript.<br>Tech: HTML, CSS, JavaScript</p>
+                <a href="https://github.com/komalgodbole16-lab/Rock_Paper_Scissor_Game"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+             </div>
+            </div>
+          
+
+            <div class="project-box">
+             <img src="images/project4.png" alt="">
+             <div class="project-layer">
+                <h4>Calculator</h4>
+                <p>A clean, functional calculator web app supporting basic arithmetic operations with a responsive design and keyboard input support.<br>Tech: HTML, CSS, JavaScript.</p>
+                <a href="https://github.com/komalgodbole16-lab/Calculator"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+             </div>
+            </div>
+
+            <div class="project-box">
+             <img src="images/project5.png" alt="">
+             <div class="project-layer">
+                <h4>Amazon Clone</h4>
+                <p>A responsive e-commerce website replicating Amazon's core UI and shopping experience, including product listings, cart functionality, and search.<br>Tech: HTML, CSS</p>
+                <a href="https://github.com/komalgodbole16-lab/Shopping_Website"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+             </div>
+            </div>
+
+            <div class="project-box">
+             <img src="images/project6.png" alt="">
+             <div class="project-layer">
+                <h4>Registration Form</h4>
+                <p>A responsive registration form built with semantic HTML and custom CSS, focusing on clean UI, form validation, and accessibility.<br>Tech: HTML, CSS, php</p>
+                <a href="https://github.com/komalgodbole16-lab/registration_form"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+             </div>
+            </div>
+          </div>
+       </section>
+
+       <!-- contact -->
+        <section class="contact" id="contact">
+    <h2 class="heading">Contact <span>Me!</span></h2>
+
+    <form id="contact-form">
+        <div class="input-box">
+            <input type="text" id="name" placeholder="Full Name">
+            <input type="email" id="email" placeholder="Email Address">
+        </div>
+        <div class="input-box">
+            <input type="number" id="mobile" placeholder="Mobile Number">
+            <input type="text" id="subject" placeholder="Email Subject">
+        </div>
+        <textarea id="message" cols="30" rows="10" placeholder="Your Message"></textarea>
+        <input type="submit" value="Send Message" class="btn">
+    </form>
+</section>
+        
+
+        <!-- footer -->
+         <footer class="footer">
+            <div class="footer-text">
+                <p>Copyright & copy; 2026 by Codehal | All Rights Reserved.</p>
+            </div>
+
+            <div class="footer-iconTop">
+                <a href="#home"><i class="fa-solid fa-circle-arrow-up"></i></a>
+            </div>
+         </footer>
+
+         <!-- scroll reveal -->
+          <script src="https://unpkg.com/scrollreveal"></script>
+
+    
+          <!-- custom js -->
+    <script src="script.js"></script>
+</body>
+</html>
